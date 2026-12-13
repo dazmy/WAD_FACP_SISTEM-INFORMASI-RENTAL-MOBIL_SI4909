@@ -26,8 +26,18 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('armada', CarController::class);
     Route::resource('paket-rentals', PaketRentalController::class);
 });
-// Endpoint API untuk praktikum deployment 
+// Endpoint API untuk praktikum deployment // punya kanta
 Route ::get ('/api/bunnies', function () {
     return \App\Models\PaketRental::all();
 });
+
+// route testing json zamzam
+Route::get('/api/testing/zamzam', function () {
+    return [
+        'status' => 'success',
+        'message' => 'API is working',
+        'data' => 'TESTING JSON RESPONSE',
+    ];
+});
+
 require __DIR__.'/auth.php';
