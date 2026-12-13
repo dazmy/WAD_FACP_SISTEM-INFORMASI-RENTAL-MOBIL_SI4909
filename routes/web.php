@@ -40,4 +40,9 @@ Route::get('/api/testing/zamzam', function () {
     ];
 });
 
+//abyan tp5
+Route::get('/api/drivers', function () {
+    return \App\Models\Driver::all();
+});
+
 require __DIR__.'/auth.php';
