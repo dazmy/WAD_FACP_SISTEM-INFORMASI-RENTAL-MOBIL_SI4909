@@ -45,4 +45,8 @@ Route::get('/api/drivers', function () {
     return \App\Models\Driver::all();
 });
 
+Route::get('/api/cars', function () {
+    return \App\Models\Car::all();
+});
+
 require __DIR__.'/auth.php';
