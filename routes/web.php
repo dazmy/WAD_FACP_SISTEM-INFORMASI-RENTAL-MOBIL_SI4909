@@ -26,5 +26,8 @@ Route::middleware(['auth'])->group(function () {
     Route::resource('armada', CarController::class);
     Route::resource('paket-rentals', PaketRentalController::class);
 });
-
+// Endpoint API untuk praktikum deployment 
+Route ::get ('/api/bunnies', function () {
+    return \App\Models\PaketRental::all();
+});
 require __DIR__.'/auth.php';
