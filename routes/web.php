@@ -19,4 +19,8 @@ Route::middleware(['auth'])->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
+Route::get('/api/drivers', function () {
+    return \App\Models\Driver::all();
+});
+
 require __DIR__.'/auth.php';
